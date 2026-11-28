@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-27T08:43:58.821303+00:00",
+  "updated_at": "2026-11-28T07:57:36.812643+00:00",
   "repos": {
     "NousResearch/hermes-agent": {
-      "latest_tag": "v0.23.4",
-      "published_at": "2026-11-24T08:17:06Z",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4"
+      "latest_tag": "v0.23.5",
+      "published_at": "2026-11-28T03:20:13Z",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5"
     },
     "NousResearch/Hermes-Function-Calling": {
       "latest_tag": null,
