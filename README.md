@@ -48,6 +48,7 @@ Hermes is two things: the **Hermes model family** (open-weight LLMs fine-tuned b
 - [OpenRouter — NousResearch](https://openrouter.ai/nousresearch) — access 18 Hermes models via one API.
 - [Honcho](https://github.com/plastic-labs/honcho) — dialectic user modeling used by Hermes Agent.
 - [Ollama](https://ollama.com) — run Hermes models locally for private inference.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) — open-source control plane that runs Hermes and OpenClaw agents on your own Kubernetes, with every conversation, tool call, log and cost recorded.
 
 ## Tutorials & Guides
 
