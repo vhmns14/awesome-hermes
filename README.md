@@ -48,6 +48,7 @@ Hermes is two things: the **Hermes model family** (open-weight LLMs fine-tuned b
 - [OpenRouter — NousResearch](https://openrouter.ai/nousresearch) — access 18 Hermes models via one API.
 - [Honcho](https://github.com/plastic-labs/honcho) — dialectic user modeling used by Hermes Agent.
 - [Ollama](https://ollama.com) — run Hermes models locally for private inference.
+- [Orkas](https://github.com/Orkas-AI/Orkas) — open-source desktop workspace that runs an installed Hermes Agent CLI as a local session alongside project tasks and other agents.
 
 ## Tutorials & Guides
 
